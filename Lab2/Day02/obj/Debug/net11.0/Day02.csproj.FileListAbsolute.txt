@@ -1,0 +1,16 @@
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\bin\Debug\net11.0\Day02.exe
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\bin\Debug\net11.0\Day02.deps.json
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\bin\Debug\net11.0\Day02.runtimeconfig.json
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\bin\Debug\net11.0\Day02.runtimeconfig.dev.json
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\bin\Debug\net11.0\Day02.dll
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\bin\Debug\net11.0\Day02.pdb
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\obj\Debug\net11.0\Day02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\obj\Debug\net11.0\Day02.AssemblyInfoInputs.cache
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\obj\Debug\net11.0\Day02.AssemblyInfo.cs
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\obj\Debug\net11.0\Day02.csproj.CoreCompileInputs.cache
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\obj\Debug\net11.0\Day02.dll
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\obj\Debug\net11.0\refint\Day02.dll
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\obj\Debug\net11.0\Day02.pdb
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\obj\Debug\net11.0\Day02.genruntimeconfig.cache
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\obj\Debug\net11.0\ref\Day02.dll
+C:\Users\El-Wattaneya\source\repos\Day02\Day02\obj\Debug\net11.0\Day02.csproj.Up2Date

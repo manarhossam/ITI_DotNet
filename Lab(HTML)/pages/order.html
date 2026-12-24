@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+    <img src="/images/logo.svg">
+    <h2>Order Plant</h2>
+    <nav>
+        <ul>
+            <li><a href="../index.html">home</a></li>
+            <li><a href="plant-guide.html">plant care guide</li></a>
+            <li><a href="order.html" > order a plant</a></li>
+            <li><a href="prices.html">Prices and visit</a></li>
+           
+        </ul>
+        </nav>
+        <hr>
+    </header>
+    <main>
+        <h2>Find a plant</h2>
+        
+       <form><label>Search</label> <input type="search" placeholder="e.g Monstera">  <button>Submit</button></form>
+       <h2 id="order a plant">Your ORDER</h2>
+       <p>feilds with * are required</p>
+       <form action="https://httpbin.org/post" method="post" >
+        <fieldset>
+             <legend>Your Details</legend>
+        <label>Full Name *</label><input type="text" name="fullname" required minlength="3" maxlength="40" autofocus ><br><br>
+       <label>Email *</label><input type="email" placeholder="you@example.com" required><br><br>
+       <label>Phone *</label><input type="number" required maxlength="11" pattern="01[0-9]{9}"><br><br>
+       <label>Password*</label><input type="password" placeholder="01000000" required minlength="11"><br><br>
+       
+       <label>Your Website<input type="url" name="website" placeholder="https://"></label><br><br>
+       </fieldset>
+       </form>
+
+//kkk 
+       <form>
+        <fieldset>
+           <label>
+            Plant *
+            <select name="plant" required>
+              <option value="" disabled selected>Choose a plant</option>
+              <optgroup label="Indoor">
+                <option value="Monstera">Monstera</option>
+                <option value="Snake Plant">Snake Plant</option>
+                <option value="Pothos">Pothos</option>
+              </optgroup>
+              <optgroup label="Outdoor">
+                <option value="Mint">Mint</option>
+                <option value="Jasmine">Jasmine</option>
+              </optgroup>
+            </select>
+         
+        </label><br><br>
+        
+<p>
+    Size:
+          <label><input type="radio" name="size" value="small" required /> small</label>
+          <label><input type="radio" name="size" value="medium" /> Medium</label>
+          <label><input type="radio" name="size" value="large" /> Large</label><br><br></p>
+
+        <label >Qunatity <input type="number" min="1" max="10" value="1"></label><br><br>
+
+        <label>Pot Type<input type="text" placeholder="Type or choose"></label><br><br>
+
+        <label>Pot Color <input type="color"name="pot_color" value="#000000"></label><br><br>
+
+        <label>Light in your home(1 to 5) <input type="range" min="1" max="5" value="1" step="1"></label><br><br>
+
+        <label >Extras: <input type="checkbox" name="extras" value="Gift Wrap" >Gift Wrap</label>
+        <label ><input type="checkbox" value="Plant food" name="extras">plant food</label><br><br>
+
+
+
+        <label >Photo of your room<input type="file" accept="image/*"></label>
+
+
+</fieldset>
+
+
+<fieldset>
+<legend>Delivery</legend>
+<p><label>Delivery date *: <input type="date" name="delivery_date" required min="2027-01-01" max="2027-01-31"></label></p>
+    <p><label>Delivery time: <input type="time" name="delivery_time" min="10:00" max="20:00"></label></p>
+    <p><label>Address *:<br><textarea name="address" rows="4" cols="45" required></textarea></label></p>
+    <p><label>Delivery fee: <input type="text" name="delivery_fee" value="40 EGP" readonly></label></p>
+    <p><label>Coupon: <input type="text" name="coupon" placeholder="No coupons this week" disabled></label></p>
+
+</fieldset>
+
+<fieldset>
+    <legend>Leafy Club (optional)</legend>
+    <p><label>Birthday month: <input type="month" name="birthday_month"></label></p>
+    <p><label>Start watering reminders in week: <input type="week" name="watering_week"></label></p>
+    <p><label>Video call with a plant expert: <input type="datetime-local" name="expert_call"></label></p>
+  </fieldset>
+
+  <p>Total: 0 EGP</p>
+
+  <button type="button">Calculate Total</button>
+  <button type="submit">Place Order</button>
+  <button type="button">Save for Later</button>
+  <button type="reset">Clear Form</button>
+<hr>
+
+<footer>
+  <p>
+    <a href="../index.html">Home</a> |
+    <a href="prices.html">Prices and Visit</a>
+  </p>
+  <p>&copy; 2026 Leafy Plant Shop</p>
+</footer>
+</body>
+</html>
